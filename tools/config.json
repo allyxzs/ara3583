@@ -1,0 +1,33 @@
+{
+ "n": 3583,
+ "name": "Printing & Photo Books Print Planner",
+ "function": "plans printing prints: megapixels needed, paper area, long-edge pixels and aspect ratio",
+ "palette": "#fda4af",
+ "layout": "orbit",
+ "port": 35830,
+ "defaults": [
+  30.0,
+  20.0,
+  300.0,
+  5.0
+ ],
+ "result": [
+  8.37,
+  0.3,
+  3543.31,
+  1.5
+ ],
+ "inputs": [
+  "Print width (cm)",
+  "Print height (cm)",
+  "Resolution (DPI)",
+  "Copies"
+ ],
+ "outputs": [
+  "Megapixels needed",
+  "Paper area, all copies (m2)",
+  "Long-edge pixels",
+  "Aspect ratio (w/h)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"14\" width=\"72\" height=\"92\" rx=\"6\" fill=\"none\" stroke=\"#fda4af\" stroke-width=\"8\"/><path d=\"M24 84 L48 58 L66 76 L80 62 L96 84\" fill=\"none\" stroke=\"#fda4af\" stroke-width=\"6\"/><circle cx=\"44\" cy=\"36\" r=\"8\" fill=\"#fda4af\"/></svg>"
+}
